@@ -1,0 +1,100 @@
+/* Estilos Generales y del Cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Encabezado y Navegación */
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #f39c12; /* Color de realce */
+}
+
+/* Contenido Principal y Secciones */
+.perfil-card, .seccion {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Imagen de Perfil */
+.perfil-foto {
+    display: block;
+    margin: 0 auto 1rem;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f39c12;
+}
+
+/* Títulos y Párrafos */
+h1, h2, h3 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+.resumen {
+    text-align: justify;
+    margin-bottom: 2rem;
+}
+
+/* Listas (Habilidades y Contacto) */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+/* Estilo para los enlaces de contacto */
+.contacto a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.contacto a:hover {
+    text-decoration: underline;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #333;
+    color: #fff;
+    margin-top: 2rem;
+}
+
+/* Estilo para el proyecto de experiencia */
+.proyecto {
+    border-left: 5px solid #3498db;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.proyecto h3 {
+    text-align: left;
+}
